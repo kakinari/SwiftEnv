@@ -1,4 +1,7 @@
 {
   "name": "SwiftEnv",
   "image": "swift:6.3.2-rhel-ubi9"
+　"extensions": [
+    　"swiftlang.swift-vscode"
+  ]
 }
